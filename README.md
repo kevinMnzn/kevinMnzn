@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there!! I'm Kevin Leonel Monzon Yxcot 👋
 
-<!--
-**kevinMnzn/kevinMnzn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Full-Stack Developer** | Dart | JavaScript | PHP | Python | C++ | Flutter | Bootstrap | MySQL 
 
-Here are some ideas to get you started:
+🏆 **1st place nationally** – WorldSkills Guatemala 2025  
+Specialty: Mobile Application Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Proyectos destacados
+- [...](...)  
+- [...](...)  
+- [...](...)  
+- [...](...)
+
+📍 Quetzaltenango, Guatemala  
+📧 kevinmonzonyx@gmail.com 
+🔗 [LinkedIn](https://www.linkedin.com/in/kevin-monz%C3%B3n-39222b277)
